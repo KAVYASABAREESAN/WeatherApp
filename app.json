@@ -1,7 +1,7 @@
 {
   "expo": {
     "name": "WeatherAppJS",
-    "slug": "WeatherAppJS",
+    "slug": "weatherapp",
     "version": "1.0.0",
     "orientation": "portrait",
     "icon": "./assets/icon.png",
@@ -20,10 +20,17 @@
         "foregroundImage": "./assets/adaptive-icon.png",
         "backgroundColor": "#ffffff"
       },
-      "edgeToEdgeEnabled": true
+      "edgeToEdgeEnabled": true,
+      "package": "com.kavya_sabareesan.weatherapp"
     },
     "web": {
       "favicon": "./assets/favicon.png"
-    }
+    },
+    "extra": {
+      "eas": {
+        "projectId": "5edb1081-502c-43ea-97bc-f00ea65a45e1"
+      }
+    },
+    "owner": "kavya_sabareesan"
   }
 }
